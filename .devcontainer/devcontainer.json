@@ -3,7 +3,7 @@
 // Tools only this repository needs come from features: the .NET SDK and sops.
 {
 	"name": "C# (.NET)",
-	"image": "ghcr.io/mmalyska/dev-workstation:2.0.0@sha256:d9b6c255cb1d304ca83c63cf757f422360b0ca82bb5f900d76f2bf10704620a1",
+	"image": "ghcr.io/mmalyska/dev-workstation:2.0.0@sha256:22fac98750500eaac463da86acaee8dce14a948845f80bfa0aca43a321a2af0f",
 
 	"features": {
 		"ghcr.io/devcontainers/features/dotnet:2": {
